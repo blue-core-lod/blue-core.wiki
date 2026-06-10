@@ -1,4 +1,4 @@
-# Welcome to the Blue Core Help Site!
+# Welcome to the Blue Core Wiki!
 
 What is Blue Core?
 Blue Core aims to create a community-operated BIBFRAME datastore where ownership and creation of the metadata are shared among member institutions, eliminating the need for duplicative institutional copies, and bringing library linked open data to production at scale.
