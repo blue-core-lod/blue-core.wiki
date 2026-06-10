@@ -1,5 +1,5 @@
 ## Searching in Blue Core
-Blue Core search uses [PostgreSQL full-text search](https://www.postgresql.org/docs/current/textsearch.html). The details below outline how the search behaves and the options available for constructing searches. If you have suggestions for improving the search, [please let us know](mailto:kmathios@stanford.edu).
+Blue Core search uses [PostgreSQL full-text search](https://www.postgresql.org/docs/current/textsearch.html). The details below outline how the search behaves and the options available for constructing searches. 
 
 * All literal data is searched from any field. This includes labels that are saved from external vocabularies via the BCL-UP service.
 
