@@ -9,5 +9,4 @@ Initial discussion of the Blue Core vision started in 2023 and then progressed i
 Participation
 Blue Core is a co-created and co-owned linked data environment. Those who contribute linked data to Blue Core hold co-ownership over data, and as a part of this co-ownership, there is an agreement that their participation is an endorsement and also an irrevocable agreement for the linked data contributed to be perpetually “locked open” in accordance with the Blue Core Vision.
 
-Contact
 Project partners can be reached at [contact@bluecore.info](mailto:contact@bluecore.info)
