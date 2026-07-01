@@ -7,7 +7,6 @@
 * Expanded and refined the search API
 * Deployed the Blue Core Stack on an on-premises VM
 * Miscellaneous bug fixes
-And more!
 
 # Blue Core Prototype
 ### 2024-2025
