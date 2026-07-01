@@ -1,5 +1,5 @@
-# Blue Core MVP Community Work Cycle 1: June 8-July 31, 2026
-## Sprint 1
+# Blue Core MVP Community Work Cycle 1
+### Sprint 1
 * Updated the Sinopia UI to reflect Blue Core requirements for creating new descriptions, filtering resources, displaying search results with entity relationships, and removing dated features
 * Developed a standalone public facing search for Blue Core resources with content negotiation and “open for editing” buttons across entity types
 * Resolved issues related to subject headings display in Marva
@@ -10,6 +10,7 @@
 And more!
 
 # Blue Core Prototype
+### 2024-2025
 * Established Blue Core database using [PostgreSQL](https://www.postgresql.org/)
 * Developed the [Blue Core API](https://dev.bcld.info/api/)
 * Workflows powered by [Apache Airflow](https://dev.bcld.info/workflows/) and the [ILS Middleware](https://github.com/LD4P/ils-middleware)
