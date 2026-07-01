@@ -9,7 +9,7 @@
 * Miscellaneous bug fixes
 And more!
 
-## Blue Core Prototype
+# Blue Core Prototype
 * Established Blue Core database using [PostgreSQL](https://www.postgresql.org/)
 * Developed the [Blue Core API](https://dev.bcld.info/api/)
 * Workflows powered by [Apache Airflow](https://dev.bcld.info/workflows/) and the [ILS Middleware](https://github.com/LD4P/ils-middleware)
