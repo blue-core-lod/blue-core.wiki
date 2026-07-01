@@ -1,7 +1,7 @@
 # About Blue Core
 - [Blue Core website](https://bluecore.info/)
 - [Blue Core demo playlist](https://youtu.be/NXtSEwbDQ1Y?si=_tL3YGl_8_yv1TT1)
-- [Latest release]
+- [Latest release](https://github.com/blue-core-lod/blue-core/wiki/Latest-Release)
 
 # Getting started
 - [Search](https://github.com/blue-core-lod/blue-core/wiki/Search)
