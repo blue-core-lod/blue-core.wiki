@@ -1,4 +1,5 @@
 # Blue Core MVP Community Work Cycle 1
+Release notes will be provided in reverse chronological order.
 ### Sprint 1
 * Updated the Sinopia UI to reflect Blue Core requirements for creating new descriptions, filtering resources, displaying search results with entity relationships, and removing dated features
 * Developed a standalone public facing search for Blue Core resources with content negotiation and “open for editing” buttons across entity types
