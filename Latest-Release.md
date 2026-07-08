@@ -1,5 +1,15 @@
 # Blue Core MVP Community Work Cycle 1
 Release notes will be provided in reverse chronological order.
+### Sprint 2
+* Completed metadata mapping between BIBFRAME and the FOLIO inventory instance
+* Established relationships between entities in Sinopia search results
+* Began work on integrating the Scriptshifter tool into the Sinopia UI
+* Created new developer documentation and the [Blue Core Wiki](https://github.com/blue-core-lod/blue-core/wiki)
+* Expanded integration testing across repositories
+* Ability to create a new description by copying an existing description in Blue Core
+* New permission set for Metadata Admins
+* Miscellaneous bug fixes
+
 ### Sprint 1
 * Updated the Sinopia UI to reflect Blue Core requirements for creating new descriptions, filtering resources, displaying search results with entity relationships, and removing dated features
 * Developed a standalone public facing search for Blue Core resources with content negotiation and “open for editing” buttons across entity types
