@@ -1,5 +1,16 @@
 # Blue Core MVP Community Work Cycle 1
 Release notes will be provided in reverse chronological order.
+
+### Sprint 3
+* Keycloak authorization changes for Airflow
+* BCL-UP integration into Marva: Blue Core Marva now offers Getty vocabularies and Homosaurus lookups within the Marva editor
+* Scriptshifter integration into Sinopia: Blue Core Sinopia now offers a drop down menu for access to language keyboard and the Scriptshifter transliteration tool, with keyboard shortcuts
+* New user messaging added when linking Blue Core resources to a local LSP
+* MARC views enabled in Blue Core Marva
+* Identifier clean up completed
+* Enhancements to search display results in Blue Core Sinopia and in HTML views
+* Miscellaneous bug fixes
+
 ### Sprint 2
 * Completed metadata mapping between BIBFRAME and the FOLIO inventory instance
 * Established relationships between entities in Sinopia search results
