@@ -16,3 +16,4 @@
 # Developer docs
 - [Onboarding](https://github.com/blue-core-lod/developer-onboarding)
 - [Deploy Blue Core in Docker](https://github.com/blue-core-lod/bluecore-stack#blue-core-stack-with-docker)
+- [BIBFRAME JSON](https://bibframe-json.org/)
