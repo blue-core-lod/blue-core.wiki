@@ -5,6 +5,8 @@
 
 # Getting started
 - [Search](https://github.com/blue-core-lod/blue-core/wiki/Search)
+- Sinopia for Blue Core
+- Marva for Blue Core
 
 # Metadata policy & best practices
 - Editing privileges and levels
