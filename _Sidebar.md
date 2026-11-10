@@ -9,7 +9,6 @@
 # Metadata policy & best practices
 - Editing privileges and levels
 - Interoperability & exchange policy
-- Interoperability & exchange policy
 - Data removal/deprecation
 
 # Developer docs
