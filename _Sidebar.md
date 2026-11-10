@@ -6,6 +6,12 @@
 # Getting started
 - [Search](https://github.com/blue-core-lod/blue-core/wiki/Search)
 
+# Metadata policy & best practices
+- Editing privileges and levels
+- Interoperability & exchange policy
+- Interoperability & exchange policy
+- Data removal/deprecation
+
 # Developer docs
 - [Onboarding](https://github.com/blue-core-lod/developer-onboarding)
 - [Deploy Blue Core in Docker](https://github.com/blue-core-lod/bluecore-stack#blue-core-stack-with-docker)
