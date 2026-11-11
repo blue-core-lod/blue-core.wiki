@@ -14,6 +14,7 @@
 - Data removal/deprecation
 
 # BIBFRAME profiles
+- Profile editing permissions
 - Sinopia for Blue Core templates
 - Marva for Blue Core profiles
 - BIG SHACL validation
