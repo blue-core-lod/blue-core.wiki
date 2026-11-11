@@ -13,6 +13,11 @@
 - Interoperability & exchange policy
 - Data removal/deprecation
 
+# BIBFRAME profiles
+- Sinopia for Blue Core templates
+- Marva for Blue Core profiles
+- BIG SHACL validation
+
 # Developer docs
 - [Onboarding](https://github.com/blue-core-lod/developer-onboarding)
 - [Deploy Blue Core in Docker](https://github.com/blue-core-lod/bluecore-stack#blue-core-stack-with-docker)
