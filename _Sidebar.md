@@ -11,6 +11,7 @@
 # Metadata policy & best practices
 - Editing privileges and levels
 - Interoperability & exchange policy
+- Metadata mapping & shapes
 - Data removal/deprecation
 
 # BIBFRAME profiles
